@@ -468,6 +468,51 @@ match_id,equipo,jugador,dorsal,titular,posicion,px,py
 2029226,Real Madrid,Álvaro Carreras,18,0,Left-Back,,
 2029226,Real Madrid,Carlos Espí,19,0,,,
 2029226,Real Madrid,Brahim Díaz,21,0,Right Winger,,
+401882789,Real Madrid,Thibaut Courtois,1,1,Goalkeeper,0.5,0.06
+401882789,Real Madrid,Dean Huijsen,4,1,Centre-Back,0.4,0.23
+401882789,Real Madrid,Ibrahima Konaté,16,1,Centre-Back,0.6,0.23
+401882789,Real Madrid,Marc Cucurella,17,1,Left-Back,0.2,0.23
+401882789,Real Madrid,Federico Valverde,8,1,Right-Back,0.8,0.23
+401882789,Real Madrid,Jude Bellingham,5,1,Attacking Midfield,0.5,0.65
+401882789,Real Madrid,Aurélien Tchouaméni,14,1,Defensive Midfield,0.3,0.44
+401882789,Real Madrid,Arda Güler,15,1,Defensive Midfield,0.7,0.44
+401882789,Real Madrid,Kylian Mbappé,10,1,Centre-Forward,0.5,0.86
+401882789,Real Madrid,Vinícius Júnior,7,1,Left Winger,0.233,0.65
+401882789,Real Madrid,Brahim Díaz,21,1,Right Winger,0.767,0.65
+401882789,Real Madrid,Eduardo Camavinga,6,0,,,
+401882789,Real Madrid,Sergio Mestre,26,0,,,
+401882789,Real Madrid,Ferland Mendy,23,0,,,
+401882789,Real Madrid,Bernardo Silva,20,0,,,
+401882789,Real Madrid,Álvaro Carreras,18,0,,,
+401882789,Real Madrid,Yan Diomande,25,0,,,
+401882789,Real Madrid,Andrii Lunin,13,0,,,
+401882789,Real Madrid,Thiago Pitarch,27,0,,,
+401882789,Real Madrid,Carlos Espí,19,0,,,
+401882789,Real Madrid,Éder Militão,3,0,,,
+401882789,Real Madrid,Antonio Rüdiger,22,0,,,
+401882789,Real Madrid,Denzel Dumfries,24,0,,,
+401882789,Alavés,Antonio Sivera,1,1,Goalkeeper,0.5,0.06
+401882789,Alavés,Ville Koski,16,1,Centre-Back,0.5,0.23
+401882789,Alavés,Jonny,17,1,Centre-Back,0.34,0.23
+401882789,Alavés,Nahuel Tenaglia,14,1,Centre-Back,0.66,0.23
+401882789,Alavés,Abde Rebbach,21,1,Left-Back,0.18,0.23
+401882789,Alavés,Ángel Pérez,7,1,Right-Back,0.82,0.23
+401882789,Alavés,Antonio Blanco,8,1,Central Midfield,0.5,0.55
+401882789,Alavés,Denis Suárez,4,1,Central Midfield,0.233,0.55
+401882789,Alavés,Pablo Ibáñez,19,1,Central Midfield,0.767,0.55
+401882789,Alavés,Mariano Díaz,9,1,Centre-Forward,0.3,0.86
+401882789,Alavés,Toni Martínez,11,1,Centre-Forward,0.7,0.86
+401882789,Alavés,Carles Aleñá,10,0,,,
+401882789,Alavés,Nicolás Valentini,2,0,,,
+401882789,Alavés,Xanet Oláiz,27,0,,,
+401882789,Alavés,Rúben Montero,33,0,,,
+401882789,Alavés,Lucas Boyé,15,0,,,
+401882789,Alavés,Selu Diallo,24,0,,,
+401882789,Alavés,Miguel Rodríguez,22,0,,,
+401882789,Alavés,Adrián Rodríguez,13,0,,,
+401882789,Alavés,Youssef Lekhedim,3,0,,,
+401882789,Alavés,Aitor Mañas,20,0,,,
+401882789,Alavés,Ander Guevara,6,0,,,
 401882798,Real Madrid,Thibaut Courtois,1,1,Goalkeeper,0.5,0.06
 401882798,Real Madrid,Dean Huijsen,4,1,Centre-Back,0.4,0.23
 401882798,Real Madrid,Ibrahima Konaté,16,1,Centre-Back,0.6,0.23
