@@ -468,6 +468,51 @@ match_id,equipo,jugador,dorsal,titular,posicion,px,py
 2029226,Real Madrid,Álvaro Carreras,18,0,Left-Back,,
 2029226,Real Madrid,Carlos Espí,19,0,,,
 2029226,Real Madrid,Brahim Díaz,21,0,Right Winger,,
+401882698,Real Sociedad,Álex Remiro,1,1,Goalkeeper,0.5,0.06
+401882698,Real Sociedad,Mamadou Sarr,19,1,Centre-Back,0.4,0.23
+401882698,Real Sociedad,Jon Martín,6,1,Centre-Back,0.6,0.23
+401882698,Real Sociedad,Aihen Muñoz,3,1,Left-Back,0.2,0.23
+401882698,Real Sociedad,Héctor Fort,22,1,Right-Back,0.8,0.23
+401882698,Real Sociedad,Luka Sucic,24,1,Attacking Midfield,0.5,0.65
+401882698,Real Sociedad,Carlos Soler,18,1,Defensive Midfield,0.3,0.44
+401882698,Real Sociedad,Beñat Turrientes,8,1,Defensive Midfield,0.7,0.44
+401882698,Real Sociedad,Mikel Oyarzabal,10,1,Centre-Forward,0.5,0.86
+401882698,Real Sociedad,Pablo Marín,15,1,Left Winger,0.233,0.65
+401882698,Real Sociedad,Job Ochieng,12,1,Right Winger,0.767,0.65
+401882698,Real Sociedad,Gonçalo Guedes,11,0,,,
+401882698,Real Sociedad,Luken Beitia,34,0,,,
+401882698,Real Sociedad,Daniel Díaz,30,0,,,
+401882698,Real Sociedad,Jon Pacheco,16,0,,,
+401882698,Real Sociedad,Alex Lebarbier,28,0,,,
+401882698,Real Sociedad,Arsen Zakharyan,23,0,,,
+401882698,Real Sociedad,Sergio Gómez,17,0,,,
+401882698,Real Sociedad,Takefusa Kubo,14,0,,,
+401882698,Real Sociedad,Gorka Carrera,27,0,,,
+401882698,Real Sociedad,Jon Gorrotxategi,4,0,,,
+401882698,Real Sociedad,Igor Zubeldia,5,0,,,
+401882698,Real Sociedad,Unai Marrero,13,0,,,
+401882698,Real Madrid,Thibaut Courtois,1,1,Goalkeeper,0.5,0.06
+401882698,Real Madrid,Dean Huijsen,4,1,Centre-Back,0.4,0.23
+401882698,Real Madrid,Antonio Rüdiger,22,1,Centre-Back,0.6,0.23
+401882698,Real Madrid,Marc Cucurella,17,1,Left-Back,0.2,0.23
+401882698,Real Madrid,Federico Valverde,8,1,Right-Back,0.8,0.23
+401882698,Real Madrid,Arda Güler,15,1,Attacking Midfield,0.5,0.65
+401882698,Real Madrid,Eduardo Camavinga,6,1,Defensive Midfield,0.3,0.44
+401882698,Real Madrid,Aurélien Tchouaméni,14,1,Defensive Midfield,0.7,0.44
+401882698,Real Madrid,Kylian Mbappé,10,1,Centre-Forward,0.5,0.86
+401882698,Real Madrid,Vinícius Júnior,7,1,Left Winger,0.233,0.65
+401882698,Real Madrid,Yan Diomande,25,1,Right Winger,0.767,0.65
+401882698,Real Madrid,Ferland Mendy,23,0,,,
+401882698,Real Madrid,Carlos Espí,19,0,,,
+401882698,Real Madrid,Álvaro Carreras,18,0,,,
+401882698,Real Madrid,Brahim Díaz,21,0,,,
+401882698,Real Madrid,Sergio Mestre,26,0,,,
+401882698,Real Madrid,Denzel Dumfries,24,0,,,
+401882698,Real Madrid,Bernardo Silva,20,0,,,
+401882698,Real Madrid,Thiago Pitarch,27,0,,,
+401882698,Real Madrid,Andrii Lunin,13,0,,,
+401882698,Real Madrid,Éder Militão,3,0,,,
+401882698,Real Madrid,Trent Alexander-Arnold,12,0,,,
 401882789,Real Madrid,Thibaut Courtois,1,1,Goalkeeper,0.5,0.06
 401882789,Real Madrid,Dean Huijsen,4,1,Centre-Back,0.4,0.23
 401882789,Real Madrid,Ibrahima Konaté,16,1,Centre-Back,0.6,0.23

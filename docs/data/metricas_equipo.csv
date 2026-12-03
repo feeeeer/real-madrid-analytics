@@ -29,6 +29,8 @@ clave,match_id,equipo,rival,goles,xg,npxg,xg_contraataque,tiros,tiros_puerta,pos
 1993983|Real Madrid,1993983,Real Madrid,Racing Santander,3,3.22,2.48,0.42,22.0,7.0,53.7,552.0,87.5,94.0,50.0,22.2,,,14.0,61.3,21.0,,,0.69,Opta
 2029226|AEK Athens,2029226,AEK Athens,Real Madrid,2,,,,9.0,5.0,30.5,289.0,83.7,64.0,30.0,29.4,,,7.0,58.0,16.0,,,,Opta
 2029226|Real Madrid,2029226,Real Madrid,AEK Athens,3,,,,24.0,8.0,69.5,659.0,89.7,107.0,66.0,8.1,,,13.0,60.0,9.0,,,,Opta
+401882698|Real Sociedad,401882698,Real Sociedad,Real Madrid,0,,,,8.0,3.0,43.7,436.0,87.6,,,,,,,,,,,,ESPN
+401882698|Real Madrid,401882698,Real Madrid,Real Sociedad,4,,,,16.0,9.0,56.3,556.0,90.5,,,,,,,,,,,,ESPN
 401882789|Real Madrid,401882789,Real Madrid,Alavés,1,,,,24.0,7.0,74.3,652.0,90.0,,,,,,,,,,,,ESPN
 401882789|Alavés,401882789,Alavés,Real Madrid,2,,,,8.0,2.0,25.7,233.0,67.4,,,,,,,,,,,,ESPN
 401882798|Real Madrid,401882798,Real Madrid,Celta Vigo,2,,,,24.0,7.0,63.5,612.0,90.4,,,,,,,,,,,,ESPN
