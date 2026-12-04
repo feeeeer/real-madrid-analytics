@@ -1663,6 +1663,162 @@ match_id,equipo,jugador,tipo,x,y,minuto,peligrosa
 2029114,Inter,Alessandro Bastoni,recuperacion,11.9,19.9,91,0
 2029114,Inter,Petar Sucic,perdida,70.3,55.7,91,0
 2029114,Real Madrid,Yan Diomande,perdida,115.0,57.8,91,0
+2029122,PSV Eindhoven,Ruben van Bommel,recuperacion,55.4,10.2,0,0
+2029122,Real Madrid,Federico Valverde,recuperacion,37.6,73.8,0,0
+2029122,Real Madrid,Bernardo Silva,recuperacion,75.6,71.5,0,0
+2029122,Real Madrid,Yan Diomande,perdida,62.9,76.2,0,0
+2029122,Real Madrid,Yan Diomande,perdida,74.6,74.0,0,0
+2029122,Real Madrid,Federico Valverde,recuperacion,40.0,48.4,1,0
+2029122,PSV Eindhoven,Paul Wanner,recuperacion,54.5,42.0,1,0
+2029122,PSV Eindhoven,Sergiño Dest,perdida,48.4,72.6,1,0
+2029122,PSV Eindhoven,Sergiño Dest,perdida,48.0,72.7,1,0
+2029122,Real Madrid,Arda Güler,perdida,73.8,12.5,1,0
+2029122,Real Madrid,Yan Diomande,perdida,26.9,75.8,2,1
+2029122,PSV Eindhoven,Sven Mijnans,recuperacion,108.6,50.2,3,0
+2029122,PSV Eindhoven,Sven Mijnans,perdida,109.4,50.2,3,0
+2029122,Real Madrid,Éder Militão,recuperacion,70.7,73.6,4,0
+2029122,Real Madrid,Aurélien Tchouaméni,recuperacion,66.4,68.2,4,0
+2029122,PSV Eindhoven,Kodai Sano,recuperacion,27.1,25.0,7,0
+2029122,Real Madrid,Kylian Mbappé,perdida,98.6,54.9,7,0
+2029122,PSV Eindhoven,Filip Kostic,perdida,69.4,3.7,7,0
+2029122,PSV Eindhoven,Filip Kostic,perdida,67.4,4.6,7,0
+2029122,Real Madrid,Arda Güler,perdida,56.0,75.7,7,0
+2029122,PSV Eindhoven,Paul Wanner,recuperacion,25.3,24.7,8,0
+2029122,Real Madrid,Antonio Rüdiger,perdida,22.4,18.4,9,1
+2029122,Real Madrid,Vinícius Júnior,recuperacion,72.7,3.8,10,0
+2029122,Real Madrid,Éder Militão,recuperacion,35.0,54.0,11,0
+2029122,PSV Eindhoven,Sergiño Dest,recuperacion,52.3,55.0,12,0
+2029122,Real Madrid,Kylian Mbappé,recuperacion,71.0,22.1,13,0
+2029122,PSV Eindhoven,Ruben van Bommel,recuperacion,40.7,17.5,13,0
+2029122,PSV Eindhoven,Ruben van Bommel,recuperacion,50.0,19.9,13,0
+2029122,Real Madrid,Éder Militão,recuperacion,4.9,59.4,14,0
+2029122,PSV Eindhoven,Ivan Perisic,recuperacion,82.3,58.9,14,0
+2029122,PSV Eindhoven,Ruben van Bommel,perdida,92.9,24.5,14,0
+2029122,PSV Eindhoven,Ivan Perisic,perdida,82.4,54.1,14,0
+2029122,PSV Eindhoven,Sven Mijnans,recuperacion,16.2,23.4,15,0
+2029122,Real Madrid,Marc Cucurella,recuperacion,43.6,9.8,16,0
+2029122,PSV Eindhoven,Filip Kostic,perdida,35.9,12.1,17,1
+2029122,PSV Eindhoven,Filip Kostic,recuperacion,38.6,5.5,18,0
+2029122,Real Madrid,Bernardo Silva,recuperacion,49.0,62.8,18,0
+2029122,PSV Eindhoven,Sven Mijnans,perdida,71.0,8.8,18,0
+2029122,Real Madrid,Aurélien Tchouaméni,perdida,64.8,37.4,18,0
+2029122,PSV Eindhoven,Kodai Sano,recuperacion,17.0,46.8,19,0
+2029122,PSV Eindhoven,Paul Wanner,recuperacion,17.8,56.7,19,0
+2029122,Real Madrid,Antonio Rüdiger,recuperacion,68.2,2.4,19,0
+2029122,Real Madrid,Federico Valverde,recuperacion,19.4,41.4,19,0
+2029122,PSV Eindhoven,Matej Kovár,recuperacion,24.4,17.5,19,0
+2029122,Real Madrid,Éder Militão,recuperacion,45.2,67.0,20,0
+2029122,Real Madrid,Éder Militão,perdida,45.2,67.0,20,0
+2029122,PSV Eindhoven,Ruben van Bommel,recuperacion,41.2,8.2,22,0
+2029122,Real Madrid,Marc Cucurella,recuperacion,32.5,16.1,22,0
+2029122,PSV Eindhoven,Lutsharel Geertruida,recuperacion,40.6,26.7,22,0
+2029122,PSV Eindhoven,Lutsharel Geertruida,recuperacion,34.7,15.0,22,0
+2029122,PSV Eindhoven,Ruben van Bommel,perdida,65.8,6.2,22,0
+2029122,Real Madrid,Yan Diomande,recuperacion,48.2,70.2,23,0
+2029122,PSV Eindhoven,Matej Kovár,recuperacion,25.9,30.6,23,0
+2029122,PSV Eindhoven,Sven Mijnans,perdida,76.8,8.5,23,0
+2029122,Real Madrid,Éder Militão,recuperacion,31.9,34.2,25,0
+2029122,Real Madrid,Yan Diomande,recuperacion,37.1,19.8,25,0
+2029122,PSV Eindhoven,Armando Obispo,recuperacion,80.0,9.7,26,0
+2029122,Real Madrid,Vinícius Júnior,recuperacion,36.7,17.2,26,0
+2029122,PSV Eindhoven,Sergiño Dest,recuperacion,88.2,61.4,26,0
+2029122,PSV Eindhoven,Kodai Sano,recuperacion,83.8,38.2,26,0
+2029122,Real Madrid,Kylian Mbappé,perdida,47.5,71.3,26,0
+2029122,PSV Eindhoven,Ivan Perisic,perdida,89.6,61.7,26,0
+2029122,Real Madrid,Vinícius Júnior,perdida,36.7,17.2,26,1
+2029122,Real Madrid,Arda Güler,perdida,38.4,39.8,26,1
+2029122,PSV Eindhoven,Lutsharel Geertruida,recuperacion,94.1,19.9,27,0
+2029122,PSV Eindhoven,Armando Obispo,recuperacion,77.6,63.2,32,0
+2029122,Real Madrid,Antonio Rüdiger,recuperacion,25.4,4.9,33,0
+2029122,Real Madrid,Yan Diomande,recuperacion,40.0,67.8,33,0
+2029122,PSV Eindhoven,Guus Til,perdida,89.5,74.6,33,0
+2029122,Real Madrid,Yan Diomande,recuperacion,50.5,73.7,34,0
+2029122,Real Madrid,Marc Cucurella,recuperacion,38.2,8.2,34,0
+2029122,Real Madrid,Yan Diomande,perdida,84.8,73.3,34,0
+2029122,Real Madrid,Éder Militão,recuperacion,23.5,68.2,35,0
+2029122,PSV Eindhoven,Armando Obispo,recuperacion,5.4,12.8,35,0
+2029122,Real Madrid,Yan Diomande,perdida,90.8,75.5,35,0
+2029122,Real Madrid,Federico Valverde,recuperacion,46.1,69.5,36,0
+2029122,PSV Eindhoven,Ivan Perisic,recuperacion,65.9,76.1,36,0
+2029122,Real Madrid,Vinícius Júnior,perdida,46.8,6.3,36,0
+2029122,Real Madrid,Yan Diomande,recuperacion,29.8,61.8,37,0
+2029122,PSV Eindhoven,Ruben van Bommel,perdida,66.7,35.4,37,0
+2029122,PSV Eindhoven,Sven Mijnans,recuperacion,79.7,39.4,39,0
+2029122,Real Madrid,Éder Militão,perdida,37.6,63.2,39,1
+2029122,Real Madrid,Vinícius Júnior,perdida,43.9,20.2,39,0
+2029122,PSV Eindhoven,Ivan Perisic,recuperacion,35.6,64.9,40,0
+2029122,PSV Eindhoven,Guus Til,recuperacion,40.6,55.7,40,0
+2029122,PSV Eindhoven,Ruben van Bommel,recuperacion,78.2,25.8,42,0
+2029122,Real Madrid,Arda Güler,recuperacion,59.2,72.5,43,0
+2029122,Real Madrid,Aurélien Tchouaméni,recuperacion,66.2,5.8,43,0
+2029122,Real Madrid,Vinícius Júnior,recuperacion,72.0,9.6,43,0
+2029122,PSV Eindhoven,Guus Til,recuperacion,59.4,65.4,43,0
+2029122,Real Madrid,Kylian Mbappé,perdida,76.3,24.1,43,0
+2029122,Real Madrid,Aurélien Tchouaméni,perdida,69.1,21.4,43,0
+2029122,Real Madrid,Arda Güler,recuperacion,64.8,9.0,44,0
+2029122,PSV Eindhoven,Sven Mijnans,recuperacion,31.8,23.1,44,0
+2029122,Real Madrid,Arda Güler,recuperacion,92.6,67.8,44,0
+2029122,PSV Eindhoven,Paul Wanner,perdida,54.0,71.8,44,0
+2029122,Real Madrid,Yan Diomande,perdida,93.2,67.1,44,0
+2029122,PSV Eindhoven,Sven Mijnans,perdida,30.2,19.2,44,1
+2029122,PSV Eindhoven,Paul Wanner,recuperacion,39.5,56.9,45,0
+2029122,Real Madrid,Federico Valverde,recuperacion,21.8,57.0,45,0
+2029122,PSV Eindhoven,Kodai Sano,recuperacion,84.1,57.4,47,0
+2029122,Real Madrid,Jude Bellingham,recuperacion,24.2,49.8,47,0
+2029122,Real Madrid,Vinícius Júnior,perdida,48.2,15.8,47,0
+2029122,Real Madrid,Vinícius Júnior,perdida,54.0,3.4,50,0
+2029122,PSV Eindhoven,Esmir Bajraktarevic,perdida,71.3,75.9,50,0
+2029122,Real Madrid,Marc Cucurella,perdida,49.7,4.0,50,0
+2029122,PSV Eindhoven,Ruben van Bommel,perdida,118.6,13.4,50,0
+2029122,PSV Eindhoven,Sven Mijnans,recuperacion,17.8,43.8,51,0
+2029122,Real Madrid,Marc Cucurella,recuperacion,88.7,9.8,51,0
+2029122,PSV Eindhoven,Guus Til,recuperacion,33.2,60.1,51,0
+2029122,PSV Eindhoven,Guus Til,perdida,37.0,70.6,51,1
+2029122,Real Madrid,Dean Huijsen,recuperacion,14.2,11.9,52,0
+2029122,PSV Eindhoven,Sven Mijnans,perdida,39.4,3.1,53,1
+2029122,PSV Eindhoven,Armando Obispo,recuperacion,11.4,28.9,54,0
+2029122,Real Madrid,Bernardo Silva,recuperacion,80.4,36.4,55,0
+2029122,PSV Eindhoven,Filip Kostic,recuperacion,13.9,3.1,55,0
+2029122,PSV Eindhoven,Lutsharel Geertruida,perdida,28.4,49.0,55,1
+2029122,Real Madrid,Federico Valverde,perdida,77.5,62.1,55,0
+2029122,Real Madrid,Ibrahima Konaté,recuperacion,76.0,61.8,56,0
+2029122,PSV Eindhoven,Lutsharel Geertruida,recuperacion,17.3,66.2,56,0
+2029122,PSV Eindhoven,Filip Kostic,recuperacion,24.2,11.3,56,0
+2029122,PSV Eindhoven,Ruben van Bommel,perdida,48.2,10.9,56,0
+2029122,PSV Eindhoven,Matej Kovár,recuperacion,2.8,44.4,57,0
+2029122,PSV Eindhoven,Sergiño Dest,perdida,46.8,70.1,58,0
+2029122,Real Madrid,Thibaut Courtois,recuperacion,27.7,43.4,61,0
+2029122,Real Madrid,Marc Cucurella,recuperacion,55.1,10.8,61,0
+2029122,Real Madrid,Federico Valverde,recuperacion,42.7,67.0,62,0
+2029122,Real Madrid,Arda Güler,recuperacion,95.0,28.1,63,0
+2029122,Real Madrid,Ibrahima Konaté,recuperacion,16.6,44.8,64,0
+2029122,Real Madrid,Dean Huijsen,perdida,63.4,42.2,66,0
+2029122,PSV Eindhoven,Ruben van Bommel,perdida,96.6,3.0,66,0
+2029122,Real Madrid,Vinícius Júnior,perdida,94.1,29.4,67,0
+2029122,Real Madrid,Dean Huijsen,perdida,44.9,48.8,69,0
+2029122,Real Madrid,Marc Cucurella,recuperacion,41.8,21.4,71,0
+2029122,PSV Eindhoven,Noah Fernandez,recuperacion,16.8,24.6,71,0
+2029122,Real Madrid,Yan Diomande,recuperacion,55.0,70.6,71,0
+2029122,PSV Eindhoven,Lutsharel Geertruida,perdida,73.9,58.1,71,0
+2029122,PSV Eindhoven,Yarek Gasiorowski,recuperacion,75.7,12.8,72,0
+2029122,PSV Eindhoven,Kodai Sano,recuperacion,26.2,37.1,76,0
+2029122,Real Madrid,Dean Huijsen,recuperacion,55.3,22.4,76,0
+2029122,Real Madrid,Federico Valverde,recuperacion,64.9,48.4,76,0
+2029122,PSV Eindhoven,Noah Fernandez,recuperacion,28.8,68.7,76,0
+2029122,PSV Eindhoven,Noah Fernandez,perdida,46.0,75.4,76,0
+2029122,Real Madrid,Federico Valverde,recuperacion,55.6,73.7,78,0
+2029122,Real Madrid,Brahim Díaz,perdida,54.0,56.2,80,0
+2029122,Real Madrid,Dean Huijsen,recuperacion,16.6,33.9,84,0
+2029122,Real Madrid,Jude Bellingham,recuperacion,52.0,38.0,86,0
+2029122,Real Madrid,Vinícius Júnior,recuperacion,107.4,6.4,88,0
+2029122,Real Madrid,Dean Huijsen,recuperacion,34.9,55.0,89,0
+2029122,Real Madrid,Kylian Mbappé,perdida,109.7,30.8,89,0
+2029122,PSV Eindhoven,Sven Mijnans,perdida,73.9,12.5,89,0
+2029122,Real Madrid,Federico Valverde,recuperacion,37.9,69.0,91,0
+2029122,Real Madrid,Federico Valverde,perdida,36.4,69.1,91,1
+2029122,Real Madrid,Eduardo Camavinga,recuperacion,52.8,67.3,92,0
+2029122,PSV Eindhoven,Lutsharel Geertruida,recuperacion,40.6,34.7,92,0
+2029122,PSV Eindhoven,Noah Fernandez,perdida,70.3,12.1,92,0
 2029124,Real Madrid,Eduardo Camavinga,recuperacion,40.2,35.8,0,0
 2029124,RBL,Willi Orbán,recuperacion,54.4,44.6,0,0
 2029124,RBL,Brajan Gruda,recuperacion,67.1,49.7,0,0
