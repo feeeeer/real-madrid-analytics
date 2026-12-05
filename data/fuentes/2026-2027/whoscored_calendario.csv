@@ -140,177 +140,178 @@ index,league,stage_id,date,home_team,away_team,home_score,away_score
 138,ESP-La Liga,25662,2026-11-30 20:00:00+00:00,Espanyol,Getafe,0,0
 139,ESP-La Liga,25662,2026-12-02 20:30:00+00:00,Barcelona,Atletico Madrid,2.0,1.0
 140,ESP-La Liga,25662,2026-12-02 18:00:00+00:00,Real Sociedad,Real Madrid,0.0,4.0
-141,INT-Champions League,25800,2026-09-08 16:45:00+00:00,AEK Athens,LASK,1,0
-142,INT-Champions League,25800,2026-09-08 19:00:00+00:00,Borussia Dortmund,Villarreal,3,2
-143,INT-Champions League,25800,2026-09-08 16:45:00+00:00,Club Brugge,Aston Villa,2,3
-144,INT-Champions League,25800,2026-09-08 19:00:00+00:00,FC Porto,Manchester City,0,2
-145,INT-Champions League,25800,2026-09-08 19:00:00+00:00,Lille,Real Betis,2,3
-146,INT-Champions League,25800,2026-09-08 19:00:00+00:00,Real Madrid,Inter,2,1
-147,INT-Champions League,25800,2026-09-09 16:45:00+00:00,Barcelona,Feyenoord,5,1
-148,INT-Champions League,25800,2026-09-09 19:00:00+00:00,Liverpool,Atletico Madrid,2,1
-149,INT-Champions League,25800,2026-09-09 19:00:00+00:00,Napoli,Arsenal,0,1
-150,INT-Champions League,25800,2026-09-09 19:00:00+00:00,Paris Saint-Germain,Slovan Bratislava,6,1
-151,INT-Champions League,25800,2026-09-09 19:00:00+00:00,Sporting CP,Galatasaray,3,1
-152,INT-Champions League,25800,2026-09-09 16:45:00+00:00,VfB Stuttgart,Viking,3,1
-153,INT-Champions League,25800,2026-09-10 19:00:00+00:00,Bayern Munich,Bodoe/Glimt,5,0
-154,INT-Champions League,25800,2026-09-10 19:00:00+00:00,Como,RB Leipzig,4,1
-155,INT-Champions League,25800,2026-09-10 16:45:00+00:00,Fenerbahce,Roma,1,1
-156,INT-Champions League,25800,2026-09-10 19:00:00+00:00,Manchester United,Sabah FK,4,0
-157,INT-Champions League,25800,2026-09-10 16:45:00+00:00,PSV Eindhoven,Shakhtar Donetsk,1,1
-158,INT-Champions League,25800,2026-09-10 19:00:00+00:00,Slavia Prague,Lens,2,3
-159,INT-Champions League,25800,2026-10-13 19:00:00+00:00,Arsenal,Lille,3,0
-160,INT-Champions League,25800,2026-10-13 19:00:00+00:00,Atletico Madrid,Manchester United,2,0
-161,INT-Champions League,25800,2026-10-13 19:00:00+00:00,Galatasaray,Barcelona,1,4
-162,INT-Champions League,25800,2026-10-13 19:00:00+00:00,Inter,Club Brugge,3,4
-163,INT-Champions League,25800,2026-10-13 16:45:00+00:00,Lens,Sporting CP,0,2
-164,INT-Champions League,25800,2026-10-13 19:00:00+00:00,RB Leipzig,PSV Eindhoven,1,0
-165,INT-Champions League,25800,2026-10-13 16:45:00+00:00,Sabah FK,Slavia Prague,2,0
-166,INT-Champions League,25800,2026-10-13 19:00:00+00:00,Viking,Bayern Munich,3,3
-167,INT-Champions League,25800,2026-10-13 19:00:00+00:00,Villarreal,Napoli,3,1
-168,INT-Champions League,25800,2026-10-14 19:00:00+00:00,Aston Villa,Fenerbahce,6,0
-169,INT-Champions League,25800,2026-10-14 19:00:00+00:00,Bodoe/Glimt,Borussia Dortmund,1,0
-170,INT-Champions League,25800,2026-10-14 16:45:00+00:00,Feyenoord,Como,3,2
-171,INT-Champions League,25800,2026-10-14 16:45:00+00:00,LASK,Liverpool,3,6
-172,INT-Champions League,25800,2026-10-14 19:00:00+00:00,Manchester City,Paris Saint-Germain,2,4
-173,INT-Champions League,25800,2026-10-14 19:00:00+00:00,Real Betis,FC Porto,3,2
-174,INT-Champions League,25800,2026-10-14 19:00:00+00:00,Roma,Real Madrid,3,4
-175,INT-Champions League,25800,2026-10-14 19:00:00+00:00,Shakhtar Donetsk,AEK Athens,3,1
-176,INT-Champions League,25800,2026-10-14 19:00:00+00:00,Slovan Bratislava,VfB Stuttgart,0,3
-177,INT-Champions League,25800,2026-10-20 19:00:00+00:00,FC Porto,PSV Eindhoven,0,1
-178,INT-Champions League,25800,2026-10-20 16:45:00+00:00,Fenerbahce,Slavia Prague,2,2
-179,INT-Champions League,25800,2026-10-20 19:00:00+00:00,Liverpool,Villarreal,4,3
-180,INT-Champions League,25800,2026-10-20 19:00:00+00:00,Manchester City,AEK Athens,5,1
-181,INT-Champions League,25800,2026-10-20 19:00:00+00:00,Napoli,Bodoe/Glimt,4,3
-182,INT-Champions League,25800,2026-10-20 19:00:00+00:00,Paris Saint-Germain,Barcelona,4,2
-183,INT-Champions League,25800,2026-10-20 19:00:00+00:00,Roma,Slovan Bratislava,4,0
-184,INT-Champions League,25800,2026-10-20 16:45:00+00:00,Sabah FK,Borussia Dortmund,1,2
-185,INT-Champions League,25800,2026-10-20 19:00:00+00:00,VfB Stuttgart,Atletico Madrid,1,1
-186,INT-Champions League,25800,2026-10-21 19:00:00+00:00,Aston Villa,Viking,3,1
-187,INT-Champions League,25800,2026-10-21 19:00:00+00:00,Bayern Munich,Arsenal,2,2
-188,INT-Champions League,25800,2026-10-21 19:00:00+00:00,Club Brugge,Lens,3,0
-189,INT-Champions League,25800,2026-10-21 16:45:00+00:00,Como,Manchester United,4,1
-190,INT-Champions League,25800,2026-10-21 19:00:00+00:00,Inter,Shakhtar Donetsk,1,0
-191,INT-Champions League,25800,2026-10-21 16:45:00+00:00,Lille,Galatasaray,2,4
-192,INT-Champions League,25800,2026-10-21 19:00:00+00:00,Real Betis,Feyenoord,1,0
-193,INT-Champions League,25800,2026-10-21 19:00:00+00:00,Real Madrid,RB Leipzig,4,1
-194,INT-Champions League,25800,2026-10-21 19:00:00+00:00,Sporting CP,LASK,2,3
-195,INT-Champions League,25800,2026-11-03 20:00:00+00:00,Atletico Madrid,Bayern Munich,0,2
-196,INT-Champions League,25800,2026-11-03 20:00:00+00:00,Barcelona,Aston Villa,3,0
-197,INT-Champions League,25800,2026-11-03 20:00:00+00:00,Bodoe/Glimt,Lille,0,0
-198,INT-Champions League,25800,2026-11-03 20:00:00+00:00,Feyenoord,Inter,0,3
-199,INT-Champions League,25800,2026-11-03 17:45:00+00:00,Galatasaray,VfB Stuttgart,2,0
-200,INT-Champions League,25800,2026-11-03 20:00:00+00:00,LASK,Slovan Bratislava,4,0
-201,INT-Champions League,25800,2026-11-03 20:00:00+00:00,Manchester United,Roma,3,2
-202,INT-Champions League,25800,2026-11-03 17:45:00+00:00,Shakhtar Donetsk,Sporting CP,0,1
-203,INT-Champions League,25800,2026-11-03 20:00:00+00:00,Villarreal,Paris Saint-Germain,0,6
-204,INT-Champions League,25800,2026-11-04 17:45:00+00:00,AEK Athens,Real Madrid,2,3
-205,INT-Champions League,25800,2026-11-04 20:00:00+00:00,Borussia Dortmund,Real Betis,2,1
-206,INT-Champions League,25800,2026-11-04 20:00:00+00:00,FC Porto,Napoli,4,1
-207,INT-Champions League,25800,2026-11-04 17:45:00+00:00,Fenerbahce,Liverpool,3,2
-208,INT-Champions League,25800,2026-11-04 20:00:00+00:00,Lens,Como,1,9
-209,INT-Champions League,25800,2026-11-04 20:00:00+00:00,PSV Eindhoven,Club Brugge,1,2
-210,INT-Champions League,25800,2026-11-04 20:00:00+00:00,RB Leipzig,Manchester City,2,3
-211,INT-Champions League,25800,2026-11-04 20:00:00+00:00,Slavia Prague,Arsenal,1,2
-212,INT-Champions League,25800,2026-11-04 20:00:00+00:00,Viking,Sabah FK,4,1
-213,INT-Champions League,25800,2026-11-24 20:00:00+00:00,Arsenal,Borussia Dortmund,1,1
-214,INT-Champions League,25800,2026-11-24 17:45:00+00:00,Bodoe/Glimt,LASK,1,0
-215,INT-Champions League,25800,2026-11-24 20:00:00+00:00,Como,AEK Athens,1,0
-216,INT-Champions League,25800,2026-11-24 20:00:00+00:00,Feyenoord,FC Porto,0,1
-217,INT-Champions League,25800,2026-11-24 17:45:00+00:00,Galatasaray,Aston Villa,1,0
-218,INT-Champions League,25800,2026-11-24 20:00:00+00:00,Manchester City,Napoli,2,2
-219,INT-Champions League,25800,2026-11-24 20:00:00+00:00,RB Leipzig,Lens,3,1
-220,INT-Champions League,25800,2026-11-24 20:00:00+00:00,Real Madrid,PSV Eindhoven,5,1
-221,INT-Champions League,25800,2026-11-24 20:00:00+00:00,Slovan Bratislava,Real Betis,0,2
-222,INT-Champions League,25800,2026-11-25 20:00:00+00:00,Atletico Madrid,Viking,2,0
-223,INT-Champions League,25800,2026-11-25 20:00:00+00:00,Club Brugge,Liverpool,0,3
-224,INT-Champions League,25800,2026-11-25 20:00:00+00:00,Inter,VfB Stuttgart,2,0
-225,INT-Champions League,25800,2026-11-25 20:00:00+00:00,Lille,Bayern Munich,2,1
-226,INT-Champions League,25800,2026-11-25 20:00:00+00:00,Paris Saint-Germain,Roma,2,2
-227,INT-Champions League,25800,2026-11-25 17:45:00+00:00,Sabah FK,Barcelona,1,4
-228,INT-Champions League,25800,2026-11-25 20:00:00+00:00,Shakhtar Donetsk,Fenerbahce,0,1
-229,INT-Champions League,25800,2026-11-25 17:45:00+00:00,Slavia Prague,Villarreal,0,1
-230,INT-Champions League,25800,2026-11-25 20:00:00+00:00,Sporting CP,Manchester United,2,2
-231,ESP-Copa del Rey,26079,2026-10-27 19:00:00+00:00,Alcala,Las Palmas,1.0,3.0
-232,ESP-Copa del Rey,26079,2026-10-27 20:00:00+00:00,Arosa SC,Pontevedra,2.0,0.0
-233,ESP-Copa del Rey,26079,2026-10-27 19:00:00+00:00,Atletico Tordesillas,CD Mirandes,3.0,3.0
-234,ESP-Copa del Rey,26079,2026-10-27 20:00:00+00:00,CD Atletico Paso,Cordoba,3.0,1.0
-235,ESP-Copa del Rey,26079,2026-10-27 17:30:00+00:00,CD Cuarte,Girona,0.0,2.0
-236,ESP-Copa del Rey,26079,2026-10-27 20:00:00+00:00,CD Manacor,Villarreal,0.0,5.0
-237,ESP-Copa del Rey,26079,2026-10-27 19:30:00+00:00,CE Manresa,Sant Andreu,2.0,2.0
-238,ESP-Copa del Rey,26079,2026-10-27 18:00:00+00:00,CF Calamocha,CE Europa,0.0,3.0
-239,ESP-Copa del Rey,26079,2026-10-27 18:45:00+00:00,Castellonense,Almeria,1.0,2.0
-240,ESP-Copa del Rey,26079,2026-10-27 19:00:00+00:00,Ciudad Lucena,Rayo Majadahonda,0.0,1.0
-241,ESP-Copa del Rey,26079,2026-10-27 19:30:00+00:00,Don Benito,CD Extremadura,2.0,4.0
-242,ESP-Copa del Rey,26079,2026-10-27 19:00:00+00:00,Gimnastica Segoviana,Cultural Leonesa,0.0,1.0
-243,ESP-Copa del Rey,26079,2026-10-27 20:00:00+00:00,Recreativo Huelva,Rayo Vallecano,2.0,3.0
-244,ESP-Copa del Rey,26079,2026-10-27 18:00:00+00:00,Sestao,Espanyol,4.0,3.0
-245,ESP-Copa del Rey,26079,2026-10-27 20:00:00+00:00,Sporting de Alcazar,Malaga,0.0,3.0
-246,ESP-Copa del Rey,26079,2026-10-27 20:00:00+00:00,Tudelano,Real Zaragoza,0.0,4.0
-247,ESP-Copa del Rey,26079,2026-10-27 19:00:00+00:00,UD Llanera,Ponferradina,1.0,1.0
-248,ESP-Copa del Rey,26079,2026-10-27 18:00:00+00:00,UD Pinatar,Elche,1.0,3.0
-249,ESP-Copa del Rey,26079,2026-10-29 20:00:00+00:00,AE Prat,Athletic Club,1.0,6.0
-250,ESP-Copa del Rey,26079,2026-10-29 19:00:00+00:00,Antequera,CDA Aguilas FC,2.0,0.0
-251,ESP-Copa del Rey,26079,2026-10-29 18:00:00+00:00,Atletico Baleares,Eldense,0.0,1.0
-252,ESP-Copa del Rey,26079,2026-10-29 18:00:00+00:00,Atletico Calatayud,Osasuna,0.0,6.0
-253,ESP-Copa del Rey,26079,2026-10-29 20:00:00+00:00,Auriense,Deportivo de A Coruna,0.0,3.0
-254,ESP-Copa del Rey,26079,2026-10-29 19:00:00+00:00,CD Covadonga,Real Valladolid,0.0,1.0
-255,ESP-Copa del Rey,26079,2026-10-29 19:00:00+00:00,CD Laredo,Burgos CF,2.0,4.0
-256,ESP-Copa del Rey,26079,2026-10-29 19:00:00+00:00,CD Varea,FC Andorra,0.0,3.0
-257,ESP-Copa del Rey,26079,2026-10-29 18:30:00+00:00,Cieza,Granada,0.0,3.0
-258,ESP-Copa del Rey,26079,2026-10-29 19:00:00+00:00,Conquense,Castellon,0.0,3.0
-259,ESP-Copa del Rey,26079,2026-10-29 18:00:00+00:00,Coruxo FC,Zamora,0.0,2.0
-260,ESP-Copa del Rey,26079,2026-10-29 19:00:00+00:00,Guijuelo,Sporting Gijon,1.0,3.0
-261,ESP-Copa del Rey,26079,2026-10-29 17:00:00+00:00,Numancia,Real Oviedo,3.0,3.0
-262,ESP-Copa del Rey,26079,2026-10-29 17:00:00+00:00,Pena Sport,SD Huesca,1.0,5.0
-263,ESP-Copa del Rey,26079,2026-10-29 18:00:00+00:00,Poblense,AD Ceuta FC,1.0,2.0
-264,ESP-Copa del Rey,26079,2026-10-29 19:30:00+00:00,RS Gimnastica,UD Ourense,3.0,1.0
-265,ESP-Copa del Rey,26079,2026-10-29 19:00:00+00:00,Real Avila,Unionistas de Salamanca,1.0,0.0
-266,ESP-Copa del Rey,26079,2026-10-29 20:00:00+00:00,Ribadesella CF,Racing Santander,0.0,2.0
-267,ESP-Copa del Rey,26079,2026-10-29 18:00:00+00:00,San Sebastian de los Reyes,CD Coria,1.0,2.0
-268,ESP-Copa del Rey,26079,2026-10-29 20:00:00+00:00,Sporting Hortaleza,Sevilla,0.0,3.0
-269,ESP-Copa del Rey,26079,2026-10-29 18:00:00+00:00,UB Lebrijana,Getafe,2.0,3.0
-270,ESP-Copa del Rey,26079,2026-10-29 20:00:00+00:00,Xerez,Cadiz,1.0,3.0
-271,ESP-Copa del Rey,26079,2026-11-10 18:00:00+00:00,Anaitasuna FT,Deportivo Alaves,1.0,6.0
-272,ESP-Copa del Rey,26079,2026-11-10 19:00:00+00:00,Mijas-Las Lagunas,Real Jaen,1.0,2.0
-273,ESP-Copa del Rey,26079,2026-11-10 18:00:00+00:00,Pamplona,Eibar,0.0,3.0
-274,ESP-Copa del Rey,26079,2026-11-10 19:00:00+00:00,SD Amorebieta,Logrones,1.0,0.0
-275,ESP-Copa del Rey,26079,2026-11-10 20:00:00+00:00,Tavernes de la Valldigna,Valencia,0.0,6.0
-276,ESP-Copa del Rey,26079,2026-11-10 19:00:00+00:00,Trival Valderas,Leganes,0.0,1.0
-277,ESP-Copa del Rey,26079,2026-11-12 18:00:00+00:00,CD Tarancon,Levante,1.0,2.0
-278,ESP-Copa del Rey,26079,2026-11-12 17:30:00+00:00,CS Puertollano,Albacete,0.0,3.0
-279,ESP-Copa del Rey,26079,2026-11-12 18:00:00+00:00,Navalcarnero,Real Betis,2.0,3.0
-280,ESP-Copa del Rey,26079,2026-11-13 20:00:00+00:00,Salamanca CF UDS,Celta Vigo,0.0,5.0
-281,ESP-Copa del Rey,26079,2026-11-18 19:00:00+00:00,Alcoyano,Mallorca,1.0,3.0
-282,ESP-Copa del Rey,26079,2026-11-18 19:00:00+00:00,CD Badajoz,Tenerife,2.0,5.0
-283,ESP-Copa del Rey,26079,2026-11-18 19:30:00+00:00,Deportiva Minera,Cartagena,1.0,2.0
-284,ESP-Copa del Rey,26079,2026-11-18 18:00:00+00:00,Portugalete,Real Union,0.0,0.0
-285,ESP-Copa del Rey,26079,2026-11-18 19:30:00+00:00,Reus,Barakaldo,1.0,1.0
-286,ESP-Copa del Rey,26079,2026-11-18 18:00:00+00:00,Utebo,Sabadell,0.0,3.0
-287,ESP-Copa del Rey,26079,2026-12-01 19:00:00+00:00,Albacete,Las Palmas,2.0,1.0
-288,ESP-Copa del Rey,26079,2026-12-01 18:00:00+00:00,Antequera,Levante,2.0,0.0
-289,ESP-Copa del Rey,26079,2026-12-01 20:00:00+00:00,CD Extremadura,Real Betis,1.0,3.0
-290,ESP-Copa del Rey,26079,2026-12-01 20:00:00+00:00,CE Europa,Rayo Vallecano,4.0,4.0
-291,ESP-Copa del Rey,26079,2026-12-01 20:00:00+00:00,Cartagena,Elche,4.0,3.0
-292,ESP-Copa del Rey,26079,2026-12-01 20:00:00+00:00,Numancia,Athletic Club,0.0,2.0
-293,ESP-Copa del Rey,26079,2026-12-01 19:00:00+00:00,Ponferradina,FC Andorra,1.0,2.0
-294,ESP-Copa del Rey,26079,2026-12-01 20:00:00+00:00,RS Gimnastica,Deportivo Alaves,0.0,2.0
-295,ESP-Copa del Rey,26079,2026-12-01 18:00:00+00:00,Reus,Racing Santander,3.0,1.0
-296,ESP-Copa del Rey,26079,2026-12-01 18:30:00+00:00,SD Huesca,Girona,2.0,3.0
-297,ESP-Copa del Rey,26079,2026-12-02 17:30:00+00:00,AD Ceuta FC,Cadiz,1.0,2.0
-298,ESP-Copa del Rey,26079,2026-12-02 19:00:00+00:00,Almeria,Granada,0.0,2.0
-299,ESP-Copa del Rey,26079,2026-12-02 20:00:00+00:00,Arosa SC,Celta Vigo,1.0,0.0
-300,ESP-Copa del Rey,26079,2026-12-02 19:00:00+00:00,CD Mirandes,Leganes,5.0,4.0
-301,ESP-Copa del Rey,26079,2026-12-02 19:00:00+00:00,Cultural Leonesa,Castellon,0.0,4.0
-302,ESP-Copa del Rey,26079,2026-12-02 19:00:00+00:00,Eldense,Tenerife,1.0,2.0
-303,ESP-Copa del Rey,26079,2026-12-02 18:00:00+00:00,Portugalete,Deportivo de A Coruna,2.0,3.0
-304,ESP-Copa del Rey,26079,2026-12-02 20:00:00+00:00,Rayo Majadahonda,Mallorca,1.0,1.0
-305,ESP-Copa del Rey,26079,2026-12-02 19:00:00+00:00,Sabadell,Sporting Gijon,0.0,3.0
-306,ESP-Copa del Rey,26079,2026-12-02 18:00:00+00:00,Sant Andreu,Eibar,3.0,0.0
-307,ESP-Copa del Rey,26079,2026-12-02 20:00:00+00:00,Sestao,Villarreal,1.0,2.0
-308,ESP-Copa del Rey,26079,2026-12-02 19:00:00+00:00,Zamora,Real Valladolid,1.0,0.0
-309,ESP-Copa del Rey,26079,2026-12-03 18:00:00+00:00,CD Atletico Paso,Sevilla,1.0,8.0
-310,ESP-Copa del Rey,26079,2026-12-03 20:00:00+00:00,CD Coria,Malaga,0.0,2.0
-311,ESP-Copa del Rey,26079,2026-12-03 18:00:00+00:00,Real Avila,Getafe,1.0,0.0
-312,ESP-Copa del Rey,26079,2026-12-03 20:00:00+00:00,Real Jaen,Valencia,0.0,2.0
-313,ESP-Copa del Rey,26079,2026-12-03 20:00:00+00:00,Real Zaragoza,Burgos CF,5.0,0.0
-314,ESP-Copa del Rey,26079,2026-12-03 20:00:00+00:00,SD Amorebieta,Osasuna,0.0,3.0
+141,ESP-La Liga,25662,2026-12-04 20:00:00+00:00,Deportivo Alaves,Espanyol,2.0,2.0
+142,INT-Champions League,25800,2026-09-08 16:45:00+00:00,AEK Athens,LASK,1,0
+143,INT-Champions League,25800,2026-09-08 19:00:00+00:00,Borussia Dortmund,Villarreal,3,2
+144,INT-Champions League,25800,2026-09-08 16:45:00+00:00,Club Brugge,Aston Villa,2,3
+145,INT-Champions League,25800,2026-09-08 19:00:00+00:00,FC Porto,Manchester City,0,2
+146,INT-Champions League,25800,2026-09-08 19:00:00+00:00,Lille,Real Betis,2,3
+147,INT-Champions League,25800,2026-09-08 19:00:00+00:00,Real Madrid,Inter,2,1
+148,INT-Champions League,25800,2026-09-09 16:45:00+00:00,Barcelona,Feyenoord,5,1
+149,INT-Champions League,25800,2026-09-09 19:00:00+00:00,Liverpool,Atletico Madrid,2,1
+150,INT-Champions League,25800,2026-09-09 19:00:00+00:00,Napoli,Arsenal,0,1
+151,INT-Champions League,25800,2026-09-09 19:00:00+00:00,Paris Saint-Germain,Slovan Bratislava,6,1
+152,INT-Champions League,25800,2026-09-09 19:00:00+00:00,Sporting CP,Galatasaray,3,1
+153,INT-Champions League,25800,2026-09-09 16:45:00+00:00,VfB Stuttgart,Viking,3,1
+154,INT-Champions League,25800,2026-09-10 19:00:00+00:00,Bayern Munich,Bodoe/Glimt,5,0
+155,INT-Champions League,25800,2026-09-10 19:00:00+00:00,Como,RB Leipzig,4,1
+156,INT-Champions League,25800,2026-09-10 16:45:00+00:00,Fenerbahce,Roma,1,1
+157,INT-Champions League,25800,2026-09-10 19:00:00+00:00,Manchester United,Sabah FK,4,0
+158,INT-Champions League,25800,2026-09-10 16:45:00+00:00,PSV Eindhoven,Shakhtar Donetsk,1,1
+159,INT-Champions League,25800,2026-09-10 19:00:00+00:00,Slavia Prague,Lens,2,3
+160,INT-Champions League,25800,2026-10-13 19:00:00+00:00,Arsenal,Lille,3,0
+161,INT-Champions League,25800,2026-10-13 19:00:00+00:00,Atletico Madrid,Manchester United,2,0
+162,INT-Champions League,25800,2026-10-13 19:00:00+00:00,Galatasaray,Barcelona,1,4
+163,INT-Champions League,25800,2026-10-13 19:00:00+00:00,Inter,Club Brugge,3,4
+164,INT-Champions League,25800,2026-10-13 16:45:00+00:00,Lens,Sporting CP,0,2
+165,INT-Champions League,25800,2026-10-13 19:00:00+00:00,RB Leipzig,PSV Eindhoven,1,0
+166,INT-Champions League,25800,2026-10-13 16:45:00+00:00,Sabah FK,Slavia Prague,2,0
+167,INT-Champions League,25800,2026-10-13 19:00:00+00:00,Viking,Bayern Munich,3,3
+168,INT-Champions League,25800,2026-10-13 19:00:00+00:00,Villarreal,Napoli,3,1
+169,INT-Champions League,25800,2026-10-14 19:00:00+00:00,Aston Villa,Fenerbahce,6,0
+170,INT-Champions League,25800,2026-10-14 19:00:00+00:00,Bodoe/Glimt,Borussia Dortmund,1,0
+171,INT-Champions League,25800,2026-10-14 16:45:00+00:00,Feyenoord,Como,3,2
+172,INT-Champions League,25800,2026-10-14 16:45:00+00:00,LASK,Liverpool,3,6
+173,INT-Champions League,25800,2026-10-14 19:00:00+00:00,Manchester City,Paris Saint-Germain,2,4
+174,INT-Champions League,25800,2026-10-14 19:00:00+00:00,Real Betis,FC Porto,3,2
+175,INT-Champions League,25800,2026-10-14 19:00:00+00:00,Roma,Real Madrid,3,4
+176,INT-Champions League,25800,2026-10-14 19:00:00+00:00,Shakhtar Donetsk,AEK Athens,3,1
+177,INT-Champions League,25800,2026-10-14 19:00:00+00:00,Slovan Bratislava,VfB Stuttgart,0,3
+178,INT-Champions League,25800,2026-10-20 19:00:00+00:00,FC Porto,PSV Eindhoven,0,1
+179,INT-Champions League,25800,2026-10-20 16:45:00+00:00,Fenerbahce,Slavia Prague,2,2
+180,INT-Champions League,25800,2026-10-20 19:00:00+00:00,Liverpool,Villarreal,4,3
+181,INT-Champions League,25800,2026-10-20 19:00:00+00:00,Manchester City,AEK Athens,5,1
+182,INT-Champions League,25800,2026-10-20 19:00:00+00:00,Napoli,Bodoe/Glimt,4,3
+183,INT-Champions League,25800,2026-10-20 19:00:00+00:00,Paris Saint-Germain,Barcelona,4,2
+184,INT-Champions League,25800,2026-10-20 19:00:00+00:00,Roma,Slovan Bratislava,4,0
+185,INT-Champions League,25800,2026-10-20 16:45:00+00:00,Sabah FK,Borussia Dortmund,1,2
+186,INT-Champions League,25800,2026-10-20 19:00:00+00:00,VfB Stuttgart,Atletico Madrid,1,1
+187,INT-Champions League,25800,2026-10-21 19:00:00+00:00,Aston Villa,Viking,3,1
+188,INT-Champions League,25800,2026-10-21 19:00:00+00:00,Bayern Munich,Arsenal,2,2
+189,INT-Champions League,25800,2026-10-21 19:00:00+00:00,Club Brugge,Lens,3,0
+190,INT-Champions League,25800,2026-10-21 16:45:00+00:00,Como,Manchester United,4,1
+191,INT-Champions League,25800,2026-10-21 19:00:00+00:00,Inter,Shakhtar Donetsk,1,0
+192,INT-Champions League,25800,2026-10-21 16:45:00+00:00,Lille,Galatasaray,2,4
+193,INT-Champions League,25800,2026-10-21 19:00:00+00:00,Real Betis,Feyenoord,1,0
+194,INT-Champions League,25800,2026-10-21 19:00:00+00:00,Real Madrid,RB Leipzig,4,1
+195,INT-Champions League,25800,2026-10-21 19:00:00+00:00,Sporting CP,LASK,2,3
+196,INT-Champions League,25800,2026-11-03 20:00:00+00:00,Atletico Madrid,Bayern Munich,0,2
+197,INT-Champions League,25800,2026-11-03 20:00:00+00:00,Barcelona,Aston Villa,3,0
+198,INT-Champions League,25800,2026-11-03 20:00:00+00:00,Bodoe/Glimt,Lille,0,0
+199,INT-Champions League,25800,2026-11-03 20:00:00+00:00,Feyenoord,Inter,0,3
+200,INT-Champions League,25800,2026-11-03 17:45:00+00:00,Galatasaray,VfB Stuttgart,2,0
+201,INT-Champions League,25800,2026-11-03 20:00:00+00:00,LASK,Slovan Bratislava,4,0
+202,INT-Champions League,25800,2026-11-03 20:00:00+00:00,Manchester United,Roma,3,2
+203,INT-Champions League,25800,2026-11-03 17:45:00+00:00,Shakhtar Donetsk,Sporting CP,0,1
+204,INT-Champions League,25800,2026-11-03 20:00:00+00:00,Villarreal,Paris Saint-Germain,0,6
+205,INT-Champions League,25800,2026-11-04 17:45:00+00:00,AEK Athens,Real Madrid,2,3
+206,INT-Champions League,25800,2026-11-04 20:00:00+00:00,Borussia Dortmund,Real Betis,2,1
+207,INT-Champions League,25800,2026-11-04 20:00:00+00:00,FC Porto,Napoli,4,1
+208,INT-Champions League,25800,2026-11-04 17:45:00+00:00,Fenerbahce,Liverpool,3,2
+209,INT-Champions League,25800,2026-11-04 20:00:00+00:00,Lens,Como,1,9
+210,INT-Champions League,25800,2026-11-04 20:00:00+00:00,PSV Eindhoven,Club Brugge,1,2
+211,INT-Champions League,25800,2026-11-04 20:00:00+00:00,RB Leipzig,Manchester City,2,3
+212,INT-Champions League,25800,2026-11-04 20:00:00+00:00,Slavia Prague,Arsenal,1,2
+213,INT-Champions League,25800,2026-11-04 20:00:00+00:00,Viking,Sabah FK,4,1
+214,INT-Champions League,25800,2026-11-24 20:00:00+00:00,Arsenal,Borussia Dortmund,1,1
+215,INT-Champions League,25800,2026-11-24 17:45:00+00:00,Bodoe/Glimt,LASK,1,0
+216,INT-Champions League,25800,2026-11-24 20:00:00+00:00,Como,AEK Athens,1,0
+217,INT-Champions League,25800,2026-11-24 20:00:00+00:00,Feyenoord,FC Porto,0,1
+218,INT-Champions League,25800,2026-11-24 17:45:00+00:00,Galatasaray,Aston Villa,1,0
+219,INT-Champions League,25800,2026-11-24 20:00:00+00:00,Manchester City,Napoli,2,2
+220,INT-Champions League,25800,2026-11-24 20:00:00+00:00,RB Leipzig,Lens,3,1
+221,INT-Champions League,25800,2026-11-24 20:00:00+00:00,Real Madrid,PSV Eindhoven,5,1
+222,INT-Champions League,25800,2026-11-24 20:00:00+00:00,Slovan Bratislava,Real Betis,0,2
+223,INT-Champions League,25800,2026-11-25 20:00:00+00:00,Atletico Madrid,Viking,2,0
+224,INT-Champions League,25800,2026-11-25 20:00:00+00:00,Club Brugge,Liverpool,0,3
+225,INT-Champions League,25800,2026-11-25 20:00:00+00:00,Inter,VfB Stuttgart,2,0
+226,INT-Champions League,25800,2026-11-25 20:00:00+00:00,Lille,Bayern Munich,2,1
+227,INT-Champions League,25800,2026-11-25 20:00:00+00:00,Paris Saint-Germain,Roma,2,2
+228,INT-Champions League,25800,2026-11-25 17:45:00+00:00,Sabah FK,Barcelona,1,4
+229,INT-Champions League,25800,2026-11-25 20:00:00+00:00,Shakhtar Donetsk,Fenerbahce,0,1
+230,INT-Champions League,25800,2026-11-25 17:45:00+00:00,Slavia Prague,Villarreal,0,1
+231,INT-Champions League,25800,2026-11-25 20:00:00+00:00,Sporting CP,Manchester United,2,2
+232,ESP-Copa del Rey,26079,2026-10-27 19:00:00+00:00,Alcala,Las Palmas,1.0,3.0
+233,ESP-Copa del Rey,26079,2026-10-27 20:00:00+00:00,Arosa SC,Pontevedra,2.0,0.0
+234,ESP-Copa del Rey,26079,2026-10-27 19:00:00+00:00,Atletico Tordesillas,CD Mirandes,3.0,3.0
+235,ESP-Copa del Rey,26079,2026-10-27 20:00:00+00:00,CD Atletico Paso,Cordoba,3.0,1.0
+236,ESP-Copa del Rey,26079,2026-10-27 17:30:00+00:00,CD Cuarte,Girona,0.0,2.0
+237,ESP-Copa del Rey,26079,2026-10-27 20:00:00+00:00,CD Manacor,Villarreal,0.0,5.0
+238,ESP-Copa del Rey,26079,2026-10-27 19:30:00+00:00,CE Manresa,Sant Andreu,2.0,2.0
+239,ESP-Copa del Rey,26079,2026-10-27 18:00:00+00:00,CF Calamocha,CE Europa,0.0,3.0
+240,ESP-Copa del Rey,26079,2026-10-27 18:45:00+00:00,Castellonense,Almeria,1.0,2.0
+241,ESP-Copa del Rey,26079,2026-10-27 19:00:00+00:00,Ciudad Lucena,Rayo Majadahonda,0.0,1.0
+242,ESP-Copa del Rey,26079,2026-10-27 19:30:00+00:00,Don Benito,CD Extremadura,2.0,4.0
+243,ESP-Copa del Rey,26079,2026-10-27 19:00:00+00:00,Gimnastica Segoviana,Cultural Leonesa,0.0,1.0
+244,ESP-Copa del Rey,26079,2026-10-27 20:00:00+00:00,Recreativo Huelva,Rayo Vallecano,2.0,3.0
+245,ESP-Copa del Rey,26079,2026-10-27 18:00:00+00:00,Sestao,Espanyol,4.0,3.0
+246,ESP-Copa del Rey,26079,2026-10-27 20:00:00+00:00,Sporting de Alcazar,Malaga,0.0,3.0
+247,ESP-Copa del Rey,26079,2026-10-27 20:00:00+00:00,Tudelano,Real Zaragoza,0.0,4.0
+248,ESP-Copa del Rey,26079,2026-10-27 19:00:00+00:00,UD Llanera,Ponferradina,1.0,1.0
+249,ESP-Copa del Rey,26079,2026-10-27 18:00:00+00:00,UD Pinatar,Elche,1.0,3.0
+250,ESP-Copa del Rey,26079,2026-10-29 20:00:00+00:00,AE Prat,Athletic Club,1.0,6.0
+251,ESP-Copa del Rey,26079,2026-10-29 19:00:00+00:00,Antequera,CDA Aguilas FC,2.0,0.0
+252,ESP-Copa del Rey,26079,2026-10-29 18:00:00+00:00,Atletico Baleares,Eldense,0.0,1.0
+253,ESP-Copa del Rey,26079,2026-10-29 18:00:00+00:00,Atletico Calatayud,Osasuna,0.0,6.0
+254,ESP-Copa del Rey,26079,2026-10-29 20:00:00+00:00,Auriense,Deportivo de A Coruna,0.0,3.0
+255,ESP-Copa del Rey,26079,2026-10-29 19:00:00+00:00,CD Covadonga,Real Valladolid,0.0,1.0
+256,ESP-Copa del Rey,26079,2026-10-29 19:00:00+00:00,CD Laredo,Burgos CF,2.0,4.0
+257,ESP-Copa del Rey,26079,2026-10-29 19:00:00+00:00,CD Varea,FC Andorra,0.0,3.0
+258,ESP-Copa del Rey,26079,2026-10-29 18:30:00+00:00,Cieza,Granada,0.0,3.0
+259,ESP-Copa del Rey,26079,2026-10-29 19:00:00+00:00,Conquense,Castellon,0.0,3.0
+260,ESP-Copa del Rey,26079,2026-10-29 18:00:00+00:00,Coruxo FC,Zamora,0.0,2.0
+261,ESP-Copa del Rey,26079,2026-10-29 19:00:00+00:00,Guijuelo,Sporting Gijon,1.0,3.0
+262,ESP-Copa del Rey,26079,2026-10-29 17:00:00+00:00,Numancia,Real Oviedo,3.0,3.0
+263,ESP-Copa del Rey,26079,2026-10-29 17:00:00+00:00,Pena Sport,SD Huesca,1.0,5.0
+264,ESP-Copa del Rey,26079,2026-10-29 18:00:00+00:00,Poblense,AD Ceuta FC,1.0,2.0
+265,ESP-Copa del Rey,26079,2026-10-29 19:30:00+00:00,RS Gimnastica,UD Ourense,3.0,1.0
+266,ESP-Copa del Rey,26079,2026-10-29 19:00:00+00:00,Real Avila,Unionistas de Salamanca,1.0,0.0
+267,ESP-Copa del Rey,26079,2026-10-29 20:00:00+00:00,Ribadesella CF,Racing Santander,0.0,2.0
+268,ESP-Copa del Rey,26079,2026-10-29 18:00:00+00:00,San Sebastian de los Reyes,CD Coria,1.0,2.0
+269,ESP-Copa del Rey,26079,2026-10-29 20:00:00+00:00,Sporting Hortaleza,Sevilla,0.0,3.0
+270,ESP-Copa del Rey,26079,2026-10-29 18:00:00+00:00,UB Lebrijana,Getafe,2.0,3.0
+271,ESP-Copa del Rey,26079,2026-10-29 20:00:00+00:00,Xerez,Cadiz,1.0,3.0
+272,ESP-Copa del Rey,26079,2026-11-10 18:00:00+00:00,Anaitasuna FT,Deportivo Alaves,1.0,6.0
+273,ESP-Copa del Rey,26079,2026-11-10 19:00:00+00:00,Mijas-Las Lagunas,Real Jaen,1.0,2.0
+274,ESP-Copa del Rey,26079,2026-11-10 18:00:00+00:00,Pamplona,Eibar,0.0,3.0
+275,ESP-Copa del Rey,26079,2026-11-10 19:00:00+00:00,SD Amorebieta,Logrones,1.0,0.0
+276,ESP-Copa del Rey,26079,2026-11-10 20:00:00+00:00,Tavernes de la Valldigna,Valencia,0.0,6.0
+277,ESP-Copa del Rey,26079,2026-11-10 19:00:00+00:00,Trival Valderas,Leganes,0.0,1.0
+278,ESP-Copa del Rey,26079,2026-11-12 18:00:00+00:00,CD Tarancon,Levante,1.0,2.0
+279,ESP-Copa del Rey,26079,2026-11-12 17:30:00+00:00,CS Puertollano,Albacete,0.0,3.0
+280,ESP-Copa del Rey,26079,2026-11-12 18:00:00+00:00,Navalcarnero,Real Betis,2.0,3.0
+281,ESP-Copa del Rey,26079,2026-11-13 20:00:00+00:00,Salamanca CF UDS,Celta Vigo,0.0,5.0
+282,ESP-Copa del Rey,26079,2026-11-18 19:00:00+00:00,Alcoyano,Mallorca,1.0,3.0
+283,ESP-Copa del Rey,26079,2026-11-18 19:00:00+00:00,CD Badajoz,Tenerife,2.0,5.0
+284,ESP-Copa del Rey,26079,2026-11-18 19:30:00+00:00,Deportiva Minera,Cartagena,1.0,2.0
+285,ESP-Copa del Rey,26079,2026-11-18 18:00:00+00:00,Portugalete,Real Union,0.0,0.0
+286,ESP-Copa del Rey,26079,2026-11-18 19:30:00+00:00,Reus,Barakaldo,1.0,1.0
+287,ESP-Copa del Rey,26079,2026-11-18 18:00:00+00:00,Utebo,Sabadell,0.0,3.0
+288,ESP-Copa del Rey,26079,2026-12-01 19:00:00+00:00,Albacete,Las Palmas,2.0,1.0
+289,ESP-Copa del Rey,26079,2026-12-01 18:00:00+00:00,Antequera,Levante,2.0,0.0
+290,ESP-Copa del Rey,26079,2026-12-01 20:00:00+00:00,CD Extremadura,Real Betis,1.0,3.0
+291,ESP-Copa del Rey,26079,2026-12-01 20:00:00+00:00,CE Europa,Rayo Vallecano,4.0,4.0
+292,ESP-Copa del Rey,26079,2026-12-01 20:00:00+00:00,Cartagena,Elche,4.0,3.0
+293,ESP-Copa del Rey,26079,2026-12-01 20:00:00+00:00,Numancia,Athletic Club,0.0,2.0
+294,ESP-Copa del Rey,26079,2026-12-01 19:00:00+00:00,Ponferradina,FC Andorra,1.0,2.0
+295,ESP-Copa del Rey,26079,2026-12-01 20:00:00+00:00,RS Gimnastica,Deportivo Alaves,0.0,2.0
+296,ESP-Copa del Rey,26079,2026-12-01 18:00:00+00:00,Reus,Racing Santander,3.0,1.0
+297,ESP-Copa del Rey,26079,2026-12-01 18:30:00+00:00,SD Huesca,Girona,2.0,3.0
+298,ESP-Copa del Rey,26079,2026-12-02 17:30:00+00:00,AD Ceuta FC,Cadiz,1.0,2.0
+299,ESP-Copa del Rey,26079,2026-12-02 19:00:00+00:00,Almeria,Granada,0.0,2.0
+300,ESP-Copa del Rey,26079,2026-12-02 20:00:00+00:00,Arosa SC,Celta Vigo,1.0,0.0
+301,ESP-Copa del Rey,26079,2026-12-02 19:00:00+00:00,CD Mirandes,Leganes,5.0,4.0
+302,ESP-Copa del Rey,26079,2026-12-02 19:00:00+00:00,Cultural Leonesa,Castellon,0.0,4.0
+303,ESP-Copa del Rey,26079,2026-12-02 19:00:00+00:00,Eldense,Tenerife,1.0,2.0
+304,ESP-Copa del Rey,26079,2026-12-02 18:00:00+00:00,Portugalete,Deportivo de A Coruna,2.0,3.0
+305,ESP-Copa del Rey,26079,2026-12-02 20:00:00+00:00,Rayo Majadahonda,Mallorca,1.0,1.0
+306,ESP-Copa del Rey,26079,2026-12-02 19:00:00+00:00,Sabadell,Sporting Gijon,0.0,3.0
+307,ESP-Copa del Rey,26079,2026-12-02 18:00:00+00:00,Sant Andreu,Eibar,3.0,0.0
+308,ESP-Copa del Rey,26079,2026-12-02 20:00:00+00:00,Sestao,Villarreal,1.0,2.0
+309,ESP-Copa del Rey,26079,2026-12-02 19:00:00+00:00,Zamora,Real Valladolid,1.0,0.0
+310,ESP-Copa del Rey,26079,2026-12-03 18:00:00+00:00,CD Atletico Paso,Sevilla,1.0,8.0
+311,ESP-Copa del Rey,26079,2026-12-03 20:00:00+00:00,CD Coria,Malaga,0.0,2.0
+312,ESP-Copa del Rey,26079,2026-12-03 18:00:00+00:00,Real Avila,Getafe,1.0,0.0
+313,ESP-Copa del Rey,26079,2026-12-03 20:00:00+00:00,Real Jaen,Valencia,0.0,2.0
+314,ESP-Copa del Rey,26079,2026-12-03 20:00:00+00:00,Real Zaragoza,Burgos CF,5.0,0.0
+315,ESP-Copa del Rey,26079,2026-12-03 20:00:00+00:00,SD Amorebieta,Osasuna,0.0,3.0
