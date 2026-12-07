@@ -545,6 +545,52 @@ match_id,equipo,jugador,dorsal,titular,posicion,px,py
 401882698,Real Madrid,Andrii Lunin,13,0,,,
 401882698,Real Madrid,Éder Militão,3,0,,,
 401882698,Real Madrid,Trent Alexander-Arnold,12,0,,,
+401882785,Athletic Club,Unai Simón,1,1,Goalkeeper,0.5,0.06
+401882785,Athletic Club,Aymeric Laporte,14,1,Centre-Back,0.4,0.23
+401882785,Athletic Club,Aitor Paredes,4,1,Centre-Back,0.6,0.23
+401882785,Athletic Club,Yuri Berchiche,17,1,Left-Back,0.2,0.23
+401882785,Athletic Club,Hugo Rincón,15,1,Right-Back,0.8,0.23
+401882785,Athletic Club,Oihan Sancet,8,1,Attacking Midfield,0.5,0.65
+401882785,Athletic Club,Beñat Gerenabarrena,24,1,Defensive Midfield,0.3,0.44
+401882785,Athletic Club,Peio Canales,28,1,Defensive Midfield,0.7,0.44
+401882785,Athletic Club,Iñaki Williams,9,1,Centre-Forward,0.5,0.86
+401882785,Athletic Club,Nico Williams,10,1,Left Winger,0.233,0.65
+401882785,Athletic Club,Álex Berenguer,7,1,Right Winger,0.767,0.65
+401882785,Athletic Club,Beñat Larrea Martín,36,0,,,
+401882785,Athletic Club,Beñat Prados,6,0,,,
+401882785,Athletic Club,Yeray,5,0,,,
+401882785,Athletic Club,Nico Serrano,22,0,,,
+401882785,Athletic Club,Robert Navarro,23,0,,,
+401882785,Athletic Club,Jesús Vizcay Hurtado,34,0,,,
+401882785,Athletic Club,Mikel Jauregizar,18,0,,,
+401882785,Athletic Club,Álex Padilla,13,0,,,
+401882785,Athletic Club,Álvaro Djaló,25,0,,,
+401882785,Athletic Club,Johaneko Louis Jean,31,0,,,
+401882785,Athletic Club,Alejandro Rego,20,0,,,
+401882785,Athletic Club,Jesús Areso,12,0,,,
+401882785,Real Madrid,Thibaut Courtois,1,1,Goalkeeper,0.5,0.06
+401882785,Real Madrid,Dean Huijsen,4,1,Centre-Back,0.4,0.23
+401882785,Real Madrid,Antonio Rüdiger,22,1,Centre-Back,0.6,0.23
+401882785,Real Madrid,Marc Cucurella,17,1,Left-Back,0.2,0.23
+401882785,Real Madrid,Federico Valverde,8,1,Right-Back,0.8,0.23
+401882785,Real Madrid,Jude Bellingham,5,1,Attacking Midfield,0.5,0.65
+401882785,Real Madrid,Aurélien Tchouaméni,14,1,Defensive Midfield,0.3,0.44
+401882785,Real Madrid,Eduardo Camavinga,6,1,Defensive Midfield,0.7,0.44
+401882785,Real Madrid,Vinícius Júnior,7,1,Centre-Forward,0.5,0.86
+401882785,Real Madrid,Yan Diomande,25,1,Left Winger,0.233,0.65
+401882785,Real Madrid,Arda Güler,15,1,Right Winger,0.767,0.65
+401882785,Real Madrid,Éder Militão,3,0,,,
+401882785,Real Madrid,Endrick,9,0,,,
+401882785,Real Madrid,Kylian Mbappé,10,0,,,
+401882785,Real Madrid,Álvaro Carreras,18,0,,,
+401882785,Real Madrid,Andrii Lunin,13,0,,,
+401882785,Real Madrid,Trent Alexander-Arnold,12,0,,,
+401882785,Real Madrid,Ferland Mendy,23,0,,,
+401882785,Real Madrid,Brahim Díaz,21,0,,,
+401882785,Real Madrid,Bernardo Silva,20,0,,,
+401882785,Real Madrid,Denzel Dumfries,24,0,,,
+401882785,Real Madrid,Thiago Pitarch,27,0,,,
+401882785,Real Madrid,Carlos Espí,19,0,,,
 401882789,Real Madrid,Thibaut Courtois,1,1,Goalkeeper,0.5,0.06
 401882789,Real Madrid,Dean Huijsen,4,1,Centre-Back,0.4,0.23
 401882789,Real Madrid,Ibrahima Konaté,16,1,Centre-Back,0.6,0.23

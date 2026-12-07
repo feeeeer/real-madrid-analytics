@@ -303,6 +303,24 @@ match_id,minuto,orden,equipo,tipo,jugador,sale
 401882698,82,82,Real Madrid,cambio,Álvaro Carreras,Marc Cucurella
 401882698,83,83,Real Madrid,cambio,Carlos Espí,Kylian Mbappé
 401882698,93,93,Real Madrid,amarilla,Aurélien Tchouaméni,
+401882785,20,20,Real Madrid,amarilla,Eduardo Camavinga,
+401882785,27,27,Athletic Club,amarilla,Nico Williams,
+401882785,33,33,Real Madrid,roja,Aurélien Tchouaméni,
+401882785,39,39,Athletic Club,amarilla,Oihan Sancet,
+401882785,46,46,Athletic Club,amarilla,Beñat Gerenabarrena,
+401882785,45,45,Athletic Club,cambio,Beñat Prados,Beñat Gerenabarrena
+401882785,51,51,Athletic Club,gol,Aymeric Laporte,
+401882785,56,56,Real Madrid,gol,Dean Huijsen,
+401882785,57,57,Athletic Club,amarilla,Beñat Prados,
+401882785,70,70,Athletic Club,cambio,Robert Navarro,Oihan Sancet
+401882785,71,71,Real Madrid,cambio,Kylian Mbappé,Vinícius Júnior
+401882785,71,71,Real Madrid,cambio,Denzel Dumfries,Arda Güler
+401882785,74,74,Athletic Club,amarilla,Hugo Rincón,
+401882785,76,76,Athletic Club,cambio,Jesús Areso,Hugo Rincón
+401882785,86,86,Athletic Club,cambio,Jesús Vizcay Hurtado,Álex Berenguer
+401882785,88,88,Real Madrid,cambio,Carlos Espí,Yan Diomande
+401882785,93,93,Real Madrid,amarilla,Denzel Dumfries,
+401882785,94,94,Athletic Club,amarilla,Aitor Paredes,
 401882789,22,22,Alavés,gol,Toni Martínez,
 401882789,45,45,Real Madrid,cambio,Bernardo Silva,Aurélien Tchouaméni
 401882789,45,45,Real Madrid,cambio,Yan Diomande,Brahim Díaz

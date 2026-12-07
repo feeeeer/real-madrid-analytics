@@ -33,6 +33,8 @@ clave,match_id,equipo,rival,goles,xg,npxg,xg_contraataque,tiros,tiros_puerta,pos
 2029122|PSV Eindhoven,2029122,PSV Eindhoven,Real Madrid,1,,,,10.0,1.0,38.5,400.0,81.2,46.0,20.0,19.2,,,12.0,63.3,25.0,,,,Opta
 401882698|Real Sociedad,401882698,Real Sociedad,Real Madrid,0,,,,8.0,3.0,43.7,436.0,87.6,,,,,,,,,,,,ESPN
 401882698|Real Madrid,401882698,Real Madrid,Real Sociedad,4,,,,16.0,9.0,56.3,556.0,90.5,,,,,,,,,,,,ESPN
+401882785|Athletic Club,401882785,Athletic Club,Real Madrid,1,,,,18.0,5.0,59.3,495.0,90.7,,,,,,,,,,,,ESPN
+401882785|Real Madrid,401882785,Real Madrid,Athletic Club,1,,,,9.0,3.0,40.7,343.0,83.4,,,,,,,,,,,,ESPN
 401882789|Real Madrid,401882789,Real Madrid,Alavés,1,,,,24.0,7.0,74.3,652.0,90.0,,,,,,,,,,,,ESPN
 401882789|Alavés,401882789,Alavés,Real Madrid,2,,,,8.0,2.0,25.7,233.0,67.4,,,,,,,,,,,,ESPN
 401882798|Real Madrid,401882798,Real Madrid,Celta Vigo,2,,,,24.0,7.0,63.5,612.0,90.4,,,,,,,,,,,,ESPN
