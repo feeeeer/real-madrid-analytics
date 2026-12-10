@@ -41,3 +41,5 @@ clave,match_id,equipo,rival,goles,xg,npxg,xg_contraataque,tiros,tiros_puerta,pos
 401882798|Celta Vigo,401882798,Celta Vigo,Real Madrid,1,,,,8.0,4.0,36.5,360.0,80.0,,,,,,,,,,,,ESPN
 401882808|Valencia,401882808,Valencia,Real Madrid,0,,,,4.0,2.0,31.7,288.0,78.1,,,,,,,,,,,,ESPN
 401882808|Real Madrid,401882808,Real Madrid,Valencia,3,,,,19.0,11.0,68.3,627.0,90.6,,,,,,,,,,,,ESPN
+401915367|Arsenal,401915367,Arsenal,Real Madrid,2,,,,17.0,3.0,50.1,479.0,90.8,,,,,,,,,,,,ESPN
+401915367|Real Madrid,401915367,Real Madrid,Arsenal,4,,,,11.0,6.0,49.9,502.0,87.8,,,,,,,,,,,,ESPN
