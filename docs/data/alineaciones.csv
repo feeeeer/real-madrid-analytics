@@ -545,6 +545,52 @@ match_id,equipo,jugador,dorsal,titular,posicion,px,py
 401882698,Real Madrid,Andrii Lunin,13,0,,,
 401882698,Real Madrid,Éder Militão,3,0,,,
 401882698,Real Madrid,Trent Alexander-Arnold,12,0,,,
+401882769,Real Madrid,Thibaut Courtois,1,1,Goalkeeper,0.5,0.06
+401882769,Real Madrid,Dean Huijsen,4,1,Centre-Back,0.4,0.23
+401882769,Real Madrid,Antonio Rüdiger,22,1,Centre-Back,0.6,0.23
+401882769,Real Madrid,Álvaro Carreras,18,1,Left-Back,0.2,0.23
+401882769,Real Madrid,Federico Valverde,8,1,Right-Back,0.8,0.23
+401882769,Real Madrid,Jude Bellingham,5,1,Attacking Midfield,0.5,0.65
+401882769,Real Madrid,Eduardo Camavinga,6,1,Defensive Midfield,0.3,0.44
+401882769,Real Madrid,Bernardo Silva,20,1,Defensive Midfield,0.7,0.44
+401882769,Real Madrid,Kylian Mbappé,10,1,Centre-Forward,0.5,0.86
+401882769,Real Madrid,Vinícius Júnior,7,1,Left Winger,0.233,0.65
+401882769,Real Madrid,Arda Güler,15,1,Right Winger,0.767,0.65
+401882769,Real Madrid,Éder Militão,3,0,,,
+401882769,Real Madrid,Andrii Lunin,13,0,,,
+401882769,Real Madrid,Denzel Dumfries,24,0,,,
+401882769,Real Madrid,Yan Diomande,25,0,,,
+401882769,Real Madrid,Trent Alexander-Arnold,12,0,,,
+401882769,Real Madrid,Ferland Mendy,23,0,,,
+401882769,Real Madrid,Ibrahima Konaté,16,0,,,
+401882769,Real Madrid,Endrick,9,0,,,
+401882769,Real Madrid,Carlos Espí,19,0,,,
+401882769,Real Madrid,Thiago Pitarch,27,0,,,
+401882769,Real Madrid,Marc Cucurella,17,0,,,
+401882769,Real Madrid,Brahim Díaz,21,0,,,
+401882769,Osasuna,Sergio Herrera,1,1,Goalkeeper,0.5,0.06
+401882769,Osasuna,Alejandro Catena,24,1,Centre-Back,0.5,0.23
+401882769,Osasuna,Jorge Herrando,5,1,Centre-Back,0.34,0.23
+401882769,Osasuna,Enzo Boyomo,22,1,Centre-Back,0.66,0.23
+401882769,Osasuna,Diego Rico,15,1,Left-Back,0.18,0.23
+401882769,Osasuna,Valentin Rosier,19,1,Right-Back,0.82,0.23
+401882769,Osasuna,Lucas Torró,6,1,Central Midfield,0.5,0.55
+401882769,Osasuna,Aimar Oroz,10,1,Central Midfield,0.233,0.55
+401882769,Osasuna,Jon Moncayola,7,1,Central Midfield,0.767,0.55
+401882769,Osasuna,Raúl Moro,18,1,Centre-Forward,0.3,0.86
+401882769,Osasuna,Ante Budimir,17,1,Centre-Forward,0.7,0.86
+401882769,Osasuna,Asier Osambela,29,0,,,
+401882769,Osasuna,Mauro Echegoyen,26,0,,,
+401882769,Osasuna,Jonathan Dubasin,21,0,,,
+401882769,Osasuna,Romain Del Castillo,20,0,,,
+401882769,Osasuna,Rubén García,14,0,,,
+401882769,Osasuna,Unai Santos,35,0,,,
+401882769,Osasuna,Iñigo Arguibide,27,0,,,
+401882769,Osasuna,Rockson Yeboah,48,0,,,
+401882769,Osasuna,Raúl García,9,0,,,
+401882769,Osasuna,Iker Muñoz,8,0,,,
+401882769,Osasuna,Enrique Barja,11,0,,,
+401882769,Osasuna,Rafa Fernández,31,0,,,
 401882785,Athletic Club,Unai Simón,1,1,Goalkeeper,0.5,0.06
 401882785,Athletic Club,Aymeric Laporte,14,1,Centre-Back,0.4,0.23
 401882785,Athletic Club,Aitor Paredes,4,1,Centre-Back,0.6,0.23

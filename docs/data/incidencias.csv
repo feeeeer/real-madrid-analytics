@@ -303,6 +303,24 @@ match_id,minuto,orden,equipo,tipo,jugador,sale
 401882698,82,82,Real Madrid,cambio,Álvaro Carreras,Marc Cucurella
 401882698,83,83,Real Madrid,cambio,Carlos Espí,Kylian Mbappé
 401882698,93,93,Real Madrid,amarilla,Aurélien Tchouaméni,
+401882769,20,20,Osasuna,amarilla,Raúl Moro,
+401882769,23,23,Real Madrid,penalti,Kylian Mbappé,
+401882769,27,27,Osasuna,amarilla,Valentin Rosier,
+401882769,45,45,Osasuna,cambio,Iñigo Arguibide,Valentin Rosier
+401882769,51,51,Real Madrid,gol,Bernardo Silva,
+401882769,58,58,Osasuna,cambio,Romain Del Castillo,Jon Moncayola
+401882769,69,69,Real Madrid,gol,Arda Güler,
+401882769,73,73,Real Madrid,amarilla,Álvaro Carreras,
+401882769,73,73,Osasuna,cambio,Raúl García,Ante Budimir
+401882769,73,73,Osasuna,cambio,Rockson Yeboah,Enzo Boyomo
+401882769,77,77,Real Madrid,gol,Vinícius Júnior,
+401882769,78,78,Real Madrid,cambio,Brahim Díaz,Kylian Mbappé
+401882769,79,79,Real Madrid,cambio,Carlos Espí,Jude Bellingham
+401882769,79,79,Real Madrid,cambio,Endrick,Arda Güler
+401882769,80,80,Real Madrid,cambio,Thiago Pitarch,Bernardo Silva
+401882769,82,82,Osasuna,cambio,Jonathan Dubasin,Raúl Moro
+401882769,82,82,Real Madrid,cambio,Ferland Mendy,Álvaro Carreras
+401882769,87,87,Real Madrid,gol,Carlos Espí,
 401882785,20,20,Real Madrid,amarilla,Eduardo Camavinga,
 401882785,27,27,Athletic Club,amarilla,Nico Williams,
 401882785,33,33,Real Madrid,roja,Aurélien Tchouaméni,
