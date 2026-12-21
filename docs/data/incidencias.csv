@@ -303,6 +303,24 @@ match_id,minuto,orden,equipo,tipo,jugador,sale
 401882698,82,82,Real Madrid,cambio,Álvaro Carreras,Marc Cucurella
 401882698,83,83,Real Madrid,cambio,Carlos Espí,Kylian Mbappé
 401882698,93,93,Real Madrid,amarilla,Aurélien Tchouaméni,
+401882763,13,13,Real Madrid,amarilla,Eduardo Camavinga,
+401882763,20,20,Real Madrid,penalti,Kylian Mbappé,
+401882763,45,45,Real Madrid,cambio,Bernardo Silva,Eduardo Camavinga
+401882763,63,63,Deportivo,cambio,Luismi Cruz,David Mella
+401882763,65,65,Real Madrid,gol,Kylian Mbappé,
+401882763,70,70,Deportivo,cambio,Marc Casadó,Lorenzo Amatucci
+401882763,70,70,Deportivo,cambio,Adama Traoré,Mario Soriano Carreno
+401882763,76,76,Deportivo,cambio,Riki Rodríguez,Diego Villares
+401882763,76,76,Deportivo,cambio,Yeremay Hernández,Pierre-Emerick Aubameyang
+401882763,78,78,Real Madrid,gol,Jude Bellingham,
+401882763,81,81,Real Madrid,cambio,Vinícius Júnior,Arda Güler
+401882763,84,84,Deportivo,amarilla,Miguel Loureiro,
+401882763,87,87,Real Madrid,amarilla,Kylian Mbappé,
+401882763,87,87,Deportivo,amarilla,Marc Casadó,
+401882763,88,88,Real Madrid,cambio,Trent Alexander-Arnold,Jude Bellingham
+401882763,88,88,Real Madrid,cambio,Endrick,Kylian Mbappé
+401882763,89,89,Real Madrid,cambio,Denzel Dumfries,Yan Diomande
+401882763,89,89,Deportivo,amarilla,Adrià Altimira,
 401882769,20,20,Osasuna,amarilla,Raúl Moro,
 401882769,23,23,Real Madrid,penalti,Kylian Mbappé,
 401882769,27,27,Osasuna,amarilla,Valentin Rosier,
